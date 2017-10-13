@@ -9,6 +9,9 @@ picture here....
 
 ## Real Time Insights within your Watson IoT Platform
 
+## How to REGISTER to receive data from Munich IoT Highlight Tower SensorTags
+Screenshots and links https://tisub1ghz.mybluemix.net/ui/#/2
+
 ## Node-RED Examples
 ### Node-RED Example - Watson IoT input Node will receive SensorTag data.
 screenshot
