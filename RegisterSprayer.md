@@ -5,5 +5,5 @@ screenshots
 screenshots
 ## Step 3 - Create a sensortag1350 Device Type
 * Devices
-![Add a new Device Type](/screenshots/WIoTP-AddDeviceType-Create.png?raw=true "WIoTP Create a new Device Type")
+![Add a new Device Type](https://raw.githubusercontent.com/wiki/binnes/Code_IoT/screenshots/WIoTP-AddDeviceType-Create.png?raw=true "WIoTP Create a new Device Type")
 ## Step 4 
