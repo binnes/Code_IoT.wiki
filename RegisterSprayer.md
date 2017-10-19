@@ -39,3 +39,4 @@ screenshots
 * You are finally ready to register your Organization to the Munich Sub1GHz Device Sprayer.  Open the [SensorTag Registration](https://tisub1ghz.mybluemix.net/ui/#/2) page.  Add a new Org by providing your Org name, Device Type, Devide ID and Auth Token.  Press the SUBMIT button. A few seconds later, your Org will be added to the Active IoT Orgs table.
 ![Register Org to Sprayer](https://raw.githubusercontent.com/wiki/binnes/Code_IoT/screenshots/RegisterWIoTPOrg2Sprayer.png?raw=true "Register Org to Sprayer")
 * If you need to delete this Org, select it from the center drop down and press the DELETE THIS ORG button. A few seconds later, your Org will be removed from the Active IoT Orgs table.
+![Delete Org from Sprayer](https://raw.githubusercontent.com/wiki/binnes/Code_IoT/screenshots/DeleteWIoTPOrgFromSprayer.png?raw=true "Delete Org from Sprayer")
