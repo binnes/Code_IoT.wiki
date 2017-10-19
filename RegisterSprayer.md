@@ -28,13 +28,14 @@ screenshots
 ### Step 5 - Add Watson IoT Platform Node to the Node-RED Palette
 * By default the Internet of Things Starter app uses a different IoT input node. To install an additional Node-RED package, press the Menu in the upper right corner.  Press the 'Manage palette' menu option. Turn to the Install tab. Enter node-red-contrib-ibm-watson-iot and finally press the Install button.
 ![Add WIoTP Node via Palette](https://raw.githubusercontent.com/wiki/binnes/Code_IoT/screenshots/NodeRED-AddWIoTPNode-Palette.png?raw=true "Add node to palette")
-### Step 6 - Configure Watson IoT Node to receive 
+### Step 6 - Configure Watson IoT Node to receive Munich SensorTag data 
 * Locate the new Watson IoT node in your Input section of the Node-RED palette. Drag it to the flow. Double click on the node to Edit the Watson IoT node properties.  Click on the Pencil to launch the Configuration dialog.
 ![Add WIoTP Node](https://raw.githubusercontent.com/wiki/binnes/Code_IoT/screenshots/NodeRED-AddWIoTPNode.png?raw=true "Add WIoTP Node")
 * Enter the device details from Step 5 above.  Press the Add button.
 ![Configure WIoTP Node](https://raw.githubusercontent.com/wiki/binnes/Code_IoT/screenshots/NodeRED-AddWIoTPNode-creds.png?raw=true "Configure WIoTP Node")
 * Press the Done button.
 ![Configure WIoTP Node](https://raw.githubusercontent.com/wiki/binnes/Code_IoT/screenshots/NodeRED-AddWIoTPNode-creds-done.png?raw=true "Configure WIoTP Node")
-## Step 7 
-* You are finally ready to register your Organization to the Munich Sub1GHz Device Sprayer.  Open the ![SensorTag Registration](https://tisub1ghz.mybluemix.net/ui/#/2) page.  Add a new Org by providing your Org name, Device Type, Devide ID and Auth Token.  Press the Submit button.
+## Step 7 - Register your Org to the Sprayer
+* You are finally ready to register your Organization to the Munich Sub1GHz Device Sprayer.  Open the [SensorTag Registration](https://tisub1ghz.mybluemix.net/ui/#/2) page.  Add a new Org by providing your Org name, Device Type, Devide ID and Auth Token.  Press the SUBMIT button. A few seconds later, your Org will be added to the Active IoT Orgs table.
 ![Register Org to Sprayer](https://raw.githubusercontent.com/wiki/binnes/Code_IoT/screenshots/RegisterWIoTPOrg2Sprayer.png?raw=true "Register Org to Sprayer")
+* If you need to delete this Org, select it from the center drop down and press the DELETE THIS ORG button. A few seconds later, your Org will be removed from the Active IoT Orgs table.
